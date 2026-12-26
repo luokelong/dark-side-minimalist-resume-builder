@@ -1,0 +1,8 @@
+{
+  "name": "Dark Side Minimalist Resume Builder",
+  "description": "Customize profile, timeline experience, skills & print themes in a 100% vector printable resume builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
