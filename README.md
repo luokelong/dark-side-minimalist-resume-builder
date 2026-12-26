@@ -1,5 +1,8 @@
 # Dark Side Minimalist Resume Builder
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize profile, timeline experience, skills & print themes
 
 Build a crisp, modern two-column resume in minutes directly in your browser—no design software or account required. **Dark Side Minimalist Resume Builder** pairs a high-contrast left sidebar for your profile badge, contact details, education, expertise, and languages with an airy right column featuring a clean vertical experience timeline and optional two-column references, exporting as a razor-sharp 100% vector PDF in US Letter or A4.
